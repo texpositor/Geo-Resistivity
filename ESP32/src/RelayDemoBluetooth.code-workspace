@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "Resistivity",
+			"path": ".."
+		},
+		{
+			"name": "Yacsi",
+			"path": "../../Yacsi"
+		}
+	],
+	"settings": {}
+}
