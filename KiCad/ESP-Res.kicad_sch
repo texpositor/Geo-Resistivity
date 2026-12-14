@@ -12692,7 +12692,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "ADS115 module"
+		(property "Value" "ADS1115 module"
 			(at 189.23 22.86 90)
 			(show_name no)
 			(do_not_autoplace no)
